@@ -514,15 +514,28 @@ export default function VisionAndPrinciplesComponent() {
             </div>
           </div>
 
-          {/* Vision Statement / Execution Philosophy Callout */}
-          {/* <div className="relative max-w-4xl mx-auto bg-brand-card border border-brand-accent/10 p-8 md:p-12 text-center rounded-sm shadow-[0_4px_30px_rgba(0,0,0,0.2)]">
-            <h4 className="text-lg font-heading tracking-widest text-brand-accent uppercase mb-4">
-              Our Execution Philosophy
-            </h4>
-            <p className="text-white text-lg md:text-xl font-light font-body italic leading-relaxed">
-              &ldquo;We don't just build spaces; we engineer high-performance real estate ecosystems. By combining rigorous IT-driven execution frameworks with proven local mastery, we deliver assets that generate long-term wealth.&rdquo;
-            </p>
-          </div> */}
+          {/* Vision & Mission Statements Callouts */}
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-5xl mx-auto mt-20">
+            {/* Vision Card */}
+            <div className="bg-brand-card border border-brand-accent/10 p-8 md:p-10 text-center rounded-sm shadow-[0_4px_30px_rgba(0,0,0,0.2)] flex flex-col justify-start">
+              <h4 className="text-xs uppercase tracking-[0.25em] font-heading font-semibold text-brand-accent mb-4">
+                Vision Statement
+              </h4>
+              <p className="text-white text-sm md:text-base font-light font-body italic leading-relaxed">
+                &ldquo;To become the most trusted name in real estate by nurturing genuine investor confidence and creating dream homes for families—homes where every key turns into safety, pride, and lifelong memories.&rdquo;
+              </p>
+            </div>
+
+            {/* Mission Card */}
+            <div className="bg-brand-card border border-brand-accent/10 p-8 md:p-10 text-center rounded-sm shadow-[0_4px_30px_rgba(0,0,0,0.2)] flex flex-col justify-start">
+              <h4 className="text-xs uppercase tracking-[0.25em] font-heading font-semibold text-brand-accent mb-4">
+                Mission Statement
+              </h4>
+              <p className="text-white text-sm md:text-base font-light font-body italic leading-relaxed">
+                &ldquo;Our mission is to build and deliver homes with heart. We are passionate about helping families realize their aspiration of owning a house, with clarity, transparency, and consistent quality. We work with deep care to ensure every project is planned and executed responsibly—so retail buyers feel supported, and investors feel valued through trustworthy communication, integrity, and timely delivery.&rdquo;
+              </p>
+            </div>
+          </div>
         </ScrollReveal>
       </div>
     </section>

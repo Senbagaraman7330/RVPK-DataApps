@@ -70,7 +70,7 @@ export default function Navbar() {
         <div className="flex items-center cursor-pointer" onClick={() => window.scrollTo({ top: 0, behavior: "smooth" })}>
           <img
             src={logoDarkMode}
-            alt="RVPK Real Estates"
+            alt="RVPK Real Estates Private Limited - Developing Your Dreams"
             className={`w-auto object-contain transition-all duration-300 hover:scale-102 ${scrolled ? "h-12" : "h-13"
               }`}
           />

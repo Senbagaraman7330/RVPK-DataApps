@@ -121,6 +121,16 @@ export default function HeroComponent() {
             </span>
           </h1>
 
+          {/* Tagline */}
+          <motion.div
+            initial={{ opacity: 0, y: 15 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 1.0, ease: "easeOut", delay: 0.9 }}
+            className="text-lg md:text-xl font-heading font-semibold text-brand-accent tracking-wider mb-6 uppercase"
+          >
+            Developing Your Dreams
+          </motion.div>
+
           {/* Supporting description */}
           <motion.p
             initial={{ opacity: 0, y: 15 }}

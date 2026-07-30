@@ -42,7 +42,7 @@ export default function ConversionComponent() {
               <h2 className="text-3xl md:text-5xl font-heading font-bold text-white mb-6 leading-tight">
                 <SplitText text="Partner With" delay={0.15} /> <br />
                 <span className="text-brand-accent">
-                  <SplitText text="RVPK Real Estates" delay={0.3} />
+                  <SplitText text="RVPK Real Estates Private Limited" delay={0.3} />
                 </span>
               </h2>
               <motion.p
@@ -115,7 +115,7 @@ export default function ConversionComponent() {
                     Inquiry Received
                   </h3>
                   <p className="text-brand-muted text-sm font-body max-w-sm mx-auto">
-                    An RVPK capital relations partner will contact you shortly to share prospectus materials and schedule a private conference.
+                    An RVPK Real Estates Private Limited capital relations partner will contact you shortly to share prospectus materials and schedule a private conference.
                   </p>
                 </motion.div>
               ) : (

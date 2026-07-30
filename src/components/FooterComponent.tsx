@@ -22,12 +22,12 @@ export default function FooterComponent() {
                 <div className="flex items-center space-x-3 mb-4 cursor-pointer" onClick={() => window.scrollTo({ top: 0, behavior: "smooth" })}>
                   <img
                     src={logoDarkMode}
-                    alt="RVPK Real Estates"
+                    alt="RVPK Real Estates Private Limited"
                     className="h-10 w-auto object-contain"
                   />
                 </div>
                 <p className="text-brand-muted text-xs md:text-sm font-body max-w-sm leading-relaxed">
-                  RVPK Real Estates is a premier capital deployment and construction partnership delivering grade-A residential and commercial assets within Bangalore's high-growth corridors.
+                  RVPK Real Estates Private Limited is a premier capital deployment and construction partnership delivering grade-A residential and commercial assets within Bangalore's high-growth corridors.
                 </p>
               </div>
             </div>
@@ -64,6 +64,7 @@ export default function FooterComponent() {
                 <p>RVPK Real Estates Private Limited</p>
                 <p>Silicon Valley Corridor, Outer Ring Road</p>
                 <p>Bangalore, Karnataka 560103</p>
+                <p className="text-brand-accent italic font-semibold pt-1">“Developing Your Dreams”</p>
                 <p className="pt-2">
                   Email:{" "}
                   <a href="mailto:invest@rvpk.in" className="text-white hover:text-brand-accent">
@@ -81,7 +82,7 @@ export default function FooterComponent() {
                 **Disclaimer**: All returns, yields (18% P.A.), and valuations mapped within this document represent private placement terms and capital structure modeling. Real estate investments are subject to market conditions, local execution dynamics, and regulatory approvals. Pre-launch allocations are subject to RERA registration gates.
               </p>
               <p>
-                &copy; {currentYear} RVPK Real Estates. All Rights Reserved. Designed for institutional trust and long-term appreciation.
+                &copy; {currentYear} RVPK Real Estates Private Limited. All Rights Reserved. | Developing Your Dreams
               </p>
             </div>
             <div className="shrink-0 text-left lg:text-right">
